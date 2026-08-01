@@ -134,8 +134,8 @@ let areas = [
 		Product.vegan("Tofu Natur"),
 		Product.vegan("Taifun Räuchertofu"),
 		Product.vegan("Räuchertofu"),
-		Product.both("Creme Vega"),
 		Product.glutenfree("Eberswalder Würstchen Vegetarios"),
+		Product.both("Oatly Aufstrich Natur - Frischkäse (150g)"),
 	
 	]),
 	new Area(1064, 406, 52, 20, "obst", [
@@ -399,13 +399,15 @@ let areas = [
 	
 	]),
 	new Area(1400, 318, 58, 20, "backen", [
-	
+		Product.vegan("San Apart Sahnesteif (125g)"),
 	]),
 	new Area(1342, 318, 58, 20, "fillinchen", [
 	
 	]),
 	new Area(1342, 262, 56, 20, "mehl", [
-	
+		Product.vegan("Weizenmehl (550g)"),
+		Product.both("Zucker (1000g)"),
+		Product.both("Puderzucker (250g)"),
 	]),
 	new Area(1400, 260, 56, 22, "kuchen", [
 	
@@ -425,9 +427,11 @@ let areas = [
 	]),
 	new Area(1490, 146, 22, 58, "butter", [
 		Product.both("Milram Schmand"),
-		Product.both("Rama Margarine"),
 		Product.both("vegane Butter"),
+		Product.both("Schmand Creme Vega"),
+		Product.both("Rama Margarine (225g)"),
 		Product.both("Deli Reform Zwiebel Schmalz"),
+		Product.glutenfree("Butter"),
 	]),
 	new Area(1488, 86, 24, 58, "grieschischer joghurt", [
 	
@@ -481,6 +485,19 @@ let areas = [
 	
 	]),
 	new Area(1184, 102, 20, 98, "alkohol", [
+	
+	]),
+	new Area(1062, 380, 56, 24, "oel", [
+		Product.both("Öl"),
+		Product.both("Sonnenblumenöl (750ml)"),
+		Product.both("Olivenöl (500ml)"),
+		Product.both("Rapsöl (750ml)"),
+		Product.both("Essig (1l)"),
+	]),
+	new Area(1116, 380, 60, 24, "gewuerze", [
+	
+	]),
+	new Area(1174, 382, 56, 22, "gewuerze", [
 	
 	]),
 	new Area(1180, 234, 20, 54, "russisch", [
@@ -561,23 +578,14 @@ let areas = [
 		Product.both("Weinstein Backpulverglutenfrei"),
 		Product.both("Zwieback glutenfrei"),
 	]),
-	new Area(1062, 380, 56, 24, "oel", [
-	
-	]),
-	new Area(1116, 380, 60, 24, "gewuerze", [
-	
-	]),
-	new Area(1174, 382, 56, 22, "gewuerze", [
-	
-	]),
 	new Area(1018, 230, 20, 152, "gummibaerchen", [
 	
 	]),
 	new Area(946, 382, 72, 20, "milka", [
-	
+		Product.vegan("weiße Schokolade Vantastic Foods (90g)"),
 	]),
 	new Area(886, 384, 60, 20, "biscoff", [
-	
+		Product.vegan("Keks Biscoff Lotus (200g)"),
 	]),
 	new Area(828, 382, 56, 20, "popcorn", [
 	
@@ -586,48 +594,6 @@ let areas = [
 	
 	]),
 	new Area(768, 230, 24, 152, "chips", [
-	
-	]),
-	new Area(746, 230, 22, 152, "haushalt", [
-	
-	]),
-	new Area(676, 384, 72, 20, "haushalt", [
-	
-	]),
-	new Area(616, 386, 58, 20, "haushalt", [
-	
-	]),
-	new Area(556, 384, 58, 20, "haushalt", [
-	
-	]),
-	new Area(516, 382, 36, 22, "haushalt", [
-	
-	]),
-	new Area(496, 230, 22, 150, "haushalt", [
-	
-	]),
-	new Area(568, 230, 20, 60, "haushalt", [
-	
-	]),
-	new Area(568, 288, 22, 54, "haushalt", [
-	
-	]),
-	new Area(590, 230, 20, 58, "haushalt", [
-	
-	]),
-	new Area(592, 288, 20, 56, "haushalt", [
-	
-	]),
-	new Area(660, 230, 22, 58, "haushalt", [
-	
-	]),
-	new Area(660, 286, 22, 60, "haushalt", [
-	
-	]),
-	new Area(682, 226, 22, 62, "haushalt", [
-	
-	]),
-	new Area(684, 288, 22, 58, "haushalt", [
 	
 	]),
 	new Area(838, 228, 24, 56, "nuesse", [
@@ -711,6 +677,48 @@ let areas = [
 	new Area(686, 98, 24, 104, "hygiene", [
 	
 	]),
+	new Area(746, 230, 22, 152, "haushalt", [
+	
+	]),
+	new Area(676, 384, 72, 20, "haushalt", [
+	
+	]),
+	new Area(616, 386, 58, 20, "haushalt", [
+	
+	]),
+	new Area(556, 384, 58, 20, "haushalt", [
+	
+	]),
+	new Area(516, 382, 36, 22, "haushalt", [
+	
+	]),
+	new Area(496, 230, 22, 150, "haushalt", [
+	
+	]),
+	new Area(568, 230, 20, 60, "haushalt", [
+	
+	]),
+	new Area(568, 288, 22, 54, "haushalt", [
+	
+	]),
+	new Area(590, 230, 20, 58, "haushalt", [
+	
+	]),
+	new Area(592, 288, 20, 56, "haushalt", [
+	
+	]),
+	new Area(660, 230, 22, 58, "haushalt", [
+	
+	]),
+	new Area(660, 286, 22, 60, "haushalt", [
+	
+	]),
+	new Area(682, 226, 22, 62, "haushalt", [
+	
+	]),
+	new Area(684, 288, 22, 58, "haushalt", [
+	
+	]),
 	new Area(528, 100, 22, 96, "brottrunk", [
 	
 	]),
@@ -751,18 +759,6 @@ let areas = [
 		Product.glutenfree("Eis"),
 		Product.glutenfree("Fruchteis"),
 	]),
-	new Area(418, 308, 22, 100, "kasse", [
-	
-	]),
-	new Area(354, 308, 22, 100, "kasse", [
-	
-	]),
-	new Area(294, 310, 18, 100, "kasse", [
-	
-	]),
-	new Area(226, 312, 22, 98, "kasse", [
-	
-	]),
 	new Area(302, 76, 20, 118, "saefte", [
 		Product.both("Kirsch Bananen Saft"),
 		Product.both("hohes C Mildes Frühstück Saft"),
@@ -789,6 +785,7 @@ let areas = [
 		Product.both("Pfirsichsaft"),
 		Product.both("ACE Saft"),
 		Product.both("Apfelschorle Saft"),
+		Product.both("Passionsfrucht Saft"),
 	]),
 	new Area(240, 60, 62, 20, "saefte", [
 		Product.both("Kirsch Bananen Saft"),
@@ -882,6 +879,19 @@ let areas = [
 		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(214, 222, 62, 20, "bier", [
+	
+	]),
+	new Area(418, 308, 22, 100, "kasse", [
+		Product.both("Kaugummis"),
+		Product.both("Tik Taks"),
+	]),
+	new Area(354, 308, 22, 100, "kasse", [
+	
+	]),
+	new Area(294, 310, 18, 100, "kasse", [
+	
+	]),
+	new Area(226, 312, 22, 98, "kasse", [
 	
 	]),
 ];
