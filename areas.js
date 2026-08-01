@@ -86,10 +86,10 @@ let areas = [
 		Product.none("Apfeldreieck"),
 	]),
 	new Area(868, 426, 18, 56, "brot", [
-	
+		Product.none("Brot"),
 	]),
 	new Area(888, 406, 58, 18, "smoothies", [
-	
+		Product.none("Orangensaft kühl"),
 	]),
 	new Area(948, 404, 54, 22, "kartoffelpuffer", [
 	
@@ -139,42 +139,6 @@ let areas = [
 	
 	]),
 	new Area(1064, 406, 52, 20, "obst", [
-		// Product.both("Apfel"), 
-		// Product.both("Himbeere"),
-		// Product.both("Bananen"),
-		// Product.both("Wassermelone"),
-		// Product.both("Nektarinen"),
-		// Product.both("Pfirsiche"),
-		// Product.both("Kiwi gold"),
-		// Product.both("Kiwi grün"),
-		// Product.both("Avocado"),
-		// Product.both("Grapefruit"),
-		// Product.both("Erdbeeren"),
-		// Product.both("Ananas"),
-		// Product.both("Weintrauben"),
-		// Product.both("Physalis"),
-		// Product.both("Zitrone"),
-		// Product.both("Orangen"),
-		// Product.both("Honigmelone"),
-		// Product.both("Kirschen"),
-		// Product.both("Aprikosen"),
-		// Product.both("Birne"),
-		// Product.both("Heidelbeeren"),
-		// Product.both("Blaubeeren"),
-		// Product.both("Passionsfrucht"),
-		// Product.both("Mango"),
-		// Product.both("Pflaumen"),
-		// Product.both("Granatapfel"),
-		// Product.both("Papaya"),
-		// Product.both("Johannisbeeren"),
-		// Product.both("Brombeeren"),
-		// Product.both("Limetten"),
-		// Product.both("Datteln"),
-		// Product.both("Drachenfrucht"),
-		// Product.both("Feigen"),
-		// Product.both("Kaki"),
-		// Product.both("Litschi"),
-		// Product.both("Stachelbeeren"),
 	
 	]),
 	new Area(1118, 406, 54, 20, "obst", [
@@ -434,16 +398,20 @@ let areas = [
 		Product.glutenfree("Butter"),
 	]),
 	new Area(1488, 86, 24, 58, "grieschischer joghurt", [
-	
+		Product.glutenfree("griechischer Joghurt"),
 	]),
 	new Area(1432, 66, 56, 20, "joghurt", [
-	
+		Product.both("Alpro Joghurt Vanille (400g)"),
+		Product.both("Alpro Natur (400g)"),
+		Product.both("Alpro Skyr ohne Zucker (400g)"),
+		Product.both("Alpro Joghurt Brownie (400g)"),
+		Product.vegan("Joghurt vegan"),
 	]),
 	new Area(1372, 64, 60, 22, "joghurt", [
 	
 	]),
 	new Area(1310, 64, 60, 22, "tiramisu", [
-	
+		Product.none("Tiramisu (2x 100g)"),
 	]),
 	new Area(1344, 114, 54, 20, "kuehl", [
 	
@@ -539,7 +507,7 @@ let areas = [
 	
 	]),
 	new Area(1044, 60, 60, 20, "asia nudeln", [
-	
+		Product.none("Asia Nudeln"),
 	]),
 	new Area(1044, 98, 20, 102, "tomatenmark", [
 		Product.both("Tomatenmark (200g)"),
@@ -672,6 +640,7 @@ let areas = [
 	]),
 	new Area(588, 96, 22, 100, "hygiene", [
 		Product.both("Zahnpasta"),
+		Product.both("Perioden Sachen"),
 	]),
 	new Area(608, 98, 22, 98, "hygiene", [
 	
