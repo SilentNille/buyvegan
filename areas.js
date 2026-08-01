@@ -511,7 +511,7 @@ let areas = [
 	
 	]),
 	new Area(1102, 140, 22, 58, "nudeln", [
-	
+		Product.vegan("Nudeln"),
 	]),
 	new Area(1124, 140, 24, 60, "alokohl", [
 	
@@ -526,7 +526,7 @@ let areas = [
 	
 	]),
 	new Area(1044, 98, 20, 102, "tomatenmark", [
-	
+		Product.both("Tomatenmark (200g)"),
 	]),
 	new Area(1022, 100, 22, 96, "konserven", [
 	
@@ -593,7 +593,7 @@ let areas = [
 	
 	]),
 	new Area(768, 230, 24, 152, "chips", [
-	
+		Product.vegan("Chips"),
 	]),
 	new Area(746, 230, 22, 152, "haushalt", [
 	
@@ -689,7 +689,10 @@ let areas = [
 	
 	]),
 	new Area(774, 134, 24, 62, "kichererbsen", [
-	
+		Product.both("Kichererbsen (265g)"),
+		Product.both("3x kleine Kichererbsen (390g)"),
+		Product.both("Rewe Kidneybohnen (420g)"),
+		Product.both("Weiße Bohnen"),
 	]),
 	new Area(740, 78, 32, 60, "hygiene", [
 	
