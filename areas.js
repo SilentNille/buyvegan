@@ -426,6 +426,7 @@ let areas = [
 	new Area(1490, 146, 22, 58, "butter", [
 		Product.both("Milram Schmand"),
 		Product.both("Rama Margarine"),
+		Product.both("vegane Butter"),
 		Product.both("Deli Reform Zwiebel Schmalz"),
 	]),
 	new Area(1488, 86, 24, 58, "grieschischer joghurt", [
@@ -486,10 +487,12 @@ let areas = [
 	
 	]),
 	new Area(1202, 232, 22, 56, "asia", [
-	
+		Product.both("Soja Sosse"),
+		Product.both("Soya Sosse"),
 	]),
 	new Area(1204, 286, 22, 60, "siracha", [
-	
+		Product.both("Siracha"),
+		Product.both("Tabasco"),
 	]),
 	new Area(1180, 288, 24, 56, "russisch", [
 	
