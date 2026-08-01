@@ -579,7 +579,9 @@ let areas = [
 		Product.both("Zwieback glutenfrei"),
 	]),
 	new Area(1018, 230, 20, 152, "gummibaerchen", [
-	
+		Product.vegan("Gummibärchen Katjes"),
+		Product.vegan("Gummibärchen Haribo"),
+
 	]),
 	new Area(946, 382, 72, 20, "milka", [
 		Product.vegan("weiße Schokolade Vantastic Foods (90g)"),
@@ -639,7 +641,7 @@ let areas = [
 	
 	]),
 	new Area(932, 98, 22, 96, "reis", [
-	
+		Product.both("Reis"),
 	]),
 	new Area(954, 98, 20, 98, "konserven", [
 	
@@ -666,7 +668,7 @@ let areas = [
 	
 	]),
 	new Area(588, 96, 22, 100, "hygiene", [
-	
+		Product.both("Zahnpasta"),
 	]),
 	new Area(608, 98, 22, 98, "hygiene", [
 	
@@ -720,7 +722,7 @@ let areas = [
 	
 	]),
 	new Area(528, 100, 22, 96, "brottrunk", [
-	
+		Product.vegan("Brottrunk"),
 	]),
 	new Area(504, 98, 22, 98, "protein", [
 	
@@ -788,58 +790,10 @@ let areas = [
 		Product.both("Passionsfrucht Saft"),
 	]),
 	new Area(240, 60, 62, 20, "saefte", [
-		Product.both("Kirsch Bananen Saft"),
-		Product.both("hohes C Mildes Frühstück Saft"),
-		Product.both("hohes C Multivitamin Saft"),
-		Product.both("Orangensaft"),
-		Product.both("Apfelsaft"),
-		Product.both("Multivitaminsaft"),
-		Product.both("Kirschsaft"),
-		Product.both("Bananensaft"),
-		Product.both("Roter Multivitaminsaft"),
-		Product.both("Mangosaft"),
-		Product.both("Ananassaft"),
-		Product.both("Tomatensaft"),
-		Product.both("Eisensaft"),
-		Product.both("Blutorangensaft"),
-		Product.both("Karottensaft"),
-    	Product.both("Capri Sonne"),
-		Product.both("Rotbäckchensaft"),
-		Product.both("Traubensaft"),
-		Product.both("Grapefruitsaft"),
-		Product.both("Drachenfruchtsaft"),
-		Product.both("Maracujasaft"),
-		Product.both("Johannisbeersaft"),
-		Product.both("Pfirsichsaft"),
-		Product.both("ACE Saft"),
-		Product.both("Apfelschorle Saft"),
+		
 	]),
 	new Area(182, 60, 58, 20, "saefte", [
-		Product.both("Kirsch Bananen Saft"),
-		Product.both("hohes C Mildes Frühstück Saft"),
-		Product.both("hohes C Multivitamin Saft"),
-		Product.both("Orangensaft"),
-		Product.both("Apfelsaft"),
-		Product.both("Multivitaminsaft"),
-		Product.both("Kirschsaft"),
-		Product.both("Bananensaft"),
-		Product.both("Roter Multivitaminsaft"),
-		Product.both("Mangosaft"),
-		Product.both("Ananassaft"),
-		Product.both("Tomatensaft"),
-		Product.both("Eisensaft"),
-		Product.both("Blutorangensaft"),
-		Product.both("Karottensaft"),
-    	Product.both("Capri Sonne"),
-		Product.both("Rotbäckchensaft"),
-		Product.both("Traubensaft"),
-		Product.both("Grapefruitsaft"),
-		Product.both("Drachenfruchtsaft"),
-		Product.both("Maracujasaft"),
-		Product.both("Johannisbeersaft"),
-		Product.both("Pfirsichsaft"),
-		Product.both("ACE Saft"),
-		Product.both("Apfelschorle Saft"),
+		
 	]),
 	new Area(122, 58, 56, 22, "wasser", [
 		Product.both("Wasser"),
@@ -864,19 +818,13 @@ let areas = [
 		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(154, 164, 56, 20, "bier", [
-		Product.both("Neumarkter Lammsbräu Bio Bier glutenfrei"),
-		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(212, 164, 58, 22, "bier", [
-		Product.both("Neumarkter Lammsbräu Bio Bier glutenfrei"),
-		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(100, 220, 56, 24, "bier", [
 	
 	]),
 	new Area(156, 220, 60, 24, "bier", [
-		Product.both("Neumarkter Lammsbräu Bio Bier glutenfrei"),
-		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(214, 222, 62, 20, "bier", [
 	
