@@ -133,6 +133,8 @@ let areas = [
 		Product.both("Rewe Bio Quinoa Bites"),
 		Product.vegan("Tofu Natur"),
 		Product.vegan("Taifun Räuchertofu"),
+		Product.vegan("Taifun Naturtofu"),
+		Product.vegan("Taifun Japanischer Tofu"),
 		Product.vegan("Räuchertofu"),
 		Product.glutenfree("Eberswalder Würstchen Vegetarios"),
 		Product.both("Oatly Aufstrich Natur - Frischkäse (150g)"),
@@ -345,7 +347,8 @@ let areas = [
 	
 	]),
 	new Area(1276, 402, 60, 22, "muesli", [
-	
+		Product.vegan("Koelln Muesli Knusper Klassik 600g"),
+		Product.vegan("Haferflocken"),
 	]),
 	new Area(1336, 402, 62, 24, "muesli", [
 	
@@ -506,6 +509,7 @@ let areas = [
 	new Area(1202, 232, 22, 56, "asia", [
 		Product.both("Soja Sosse"),
 		Product.both("Soya Sosse"),
+		Product.both("Reispapier"),
 	]),
 	new Area(1204, 286, 22, 60, "siracha", [
 		Product.both("Siracha"),
@@ -728,10 +732,11 @@ let areas = [
 	
 	]),
 	new Area(466, 56, 58, 20, "burgertk", [
-	
+		 Product.both("Rewe Vegan Burger TK"),
+		 Product.both("Beyond Vegan Burger TK"),
 	]),
 	new Area(404, 56, 60, 22, "erbsentk", [
-	
+		 Product.both("Erbsen TK"),
 	]),
 	new Area(350, 56, 52, 22, "fruechtetk", [
 	
