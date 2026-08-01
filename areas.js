@@ -134,8 +134,8 @@ let areas = [
 		Product.vegan("Tofu Natur"),
 		Product.vegan("Taifun Räuchertofu"),
 		Product.vegan("Räuchertofu"),
-		Product.both("Creme Vega"),
 		Product.glutenfree("Eberswalder Würstchen Vegetarios"),
+		Product.both("Oatly Aufstrich Natur - Frischkäse (150g)"),
 	
 	]),
 	new Area(1064, 406, 52, 20, "obst", [
@@ -399,13 +399,15 @@ let areas = [
 	
 	]),
 	new Area(1400, 318, 58, 20, "backen", [
-	
+		Product.vegan("San Apart Sahnesteif (125g)"),
 	]),
 	new Area(1342, 318, 58, 20, "fillinchen", [
 	
 	]),
 	new Area(1342, 262, 56, 20, "mehl", [
-	
+		Product.vegan("Weizenmehl (550g)"),
+		Product.both("Zucker (1000g)"),
+		Product.both("Puderzucker (250g)"),
 	]),
 	new Area(1400, 260, 56, 22, "kuchen", [
 	
@@ -425,8 +427,10 @@ let areas = [
 	]),
 	new Area(1490, 146, 22, 58, "butter", [
 		Product.both("Milram Schmand"),
-		Product.both("Rama Margarine"),
+		Product.both("Schmand Creme Vega"),
+		Product.both("Rama Margarine (225g)"),
 		Product.both("Deli Reform Zwiebel Schmalz"),
+		Product.glutenfree("Butter"),
 	]),
 	new Area(1488, 86, 24, 58, "grieschischer joghurt", [
 	
@@ -559,7 +563,11 @@ let areas = [
 		Product.both("Zwieback glutenfrei"),
 	]),
 	new Area(1062, 380, 56, 24, "oel", [
-	
+		Product.both("Öl"),
+		Product.both("Sonnenblumenöl (750ml)"),
+		Product.both("Olivenöl (500ml)"),
+		Product.both("Rapsöl (750ml)"),
+		Product.both("Essig (1l)"),
 	]),
 	new Area(1116, 380, 60, 24, "gewuerze", [
 	
@@ -571,10 +579,10 @@ let areas = [
 	
 	]),
 	new Area(946, 382, 72, 20, "milka", [
-	
+		Product.vegan("weiße Schokolade Vantastic Foods (90g)"),
 	]),
 	new Area(886, 384, 60, 20, "biscoff", [
-	
+		Product.vegan("Keks Biscoff Lotus (200g)"),
 	]),
 	new Area(828, 382, 56, 20, "popcorn", [
 	
@@ -786,6 +794,7 @@ let areas = [
 		Product.both("Pfirsichsaft"),
 		Product.both("ACE Saft"),
 		Product.both("Apfelschorle Saft"),
+		Product.both("Passionsfrucht Saft"),
 	]),
 	new Area(240, 60, 62, 20, "saefte", [
 		Product.both("Kirsch Bananen Saft"),
