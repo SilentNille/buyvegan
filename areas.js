@@ -389,7 +389,7 @@ let areas = [
 		Product.glutenfree("Eier"),
 	]),
 	new Area(1300, 262, 18, 56, "schlagsahne", [
-		Product.both("Schlagfix universele Schlagcreme"),
+		Product.both("Schlagfix  Schlagsahne universelle Schlagcreme"),
 		Product.both("Schlagfix Sprühfertig Schlagcreme"),
 	]),
 	new Area(1490, 146, 22, 58, "butter", [
