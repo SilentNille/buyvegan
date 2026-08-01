@@ -827,19 +827,13 @@ let areas = [
 		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(154, 164, 56, 20, "bier", [
-		Product.both("Neumarkter Lammsbräu Bio Bier glutenfrei"),
-		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(212, 164, 58, 22, "bier", [
-		Product.both("Neumarkter Lammsbräu Bio Bier glutenfrei"),
-		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(100, 220, 56, 24, "bier", [
 	
 	]),
 	new Area(156, 220, 60, 24, "bier", [
-		Product.both("Neumarkter Lammsbräu Bio Bier glutenfrei"),
-		Product.both("Bitburger Helles Lager Bier glutenfrei"),
 	]),
 	new Area(214, 222, 62, 20, "bier", [
 	
