@@ -6,7 +6,10 @@ const all = { vegan: false, glutenfree: false };
 test("catalog lists each product once", () => {
 	expect(products).toHaveLength(areasOf.size);
 	expect(search("Bitburger", all)).toHaveLength(1);
-	expect(areasOf.get("Bitburger Helles Lager Bier glutenfrei")?.length).toBe(4);
+	expect(search("Wasser", all).filter((p) => p.name === "Wasser")).toHaveLength(
+		1,
+	);
+	expect(areasOf.get("Wasser")?.length).toBe(2);
 });
 
 test("search normalizes umlauts and spaces, empty query finds nothing", () => {
