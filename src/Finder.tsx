@@ -53,6 +53,30 @@ export function Finder() {
 
 	return (
 		<>
+			<div class="flex shrink-0 flex-col gap-2 border-b p-3">
+				<input
+					type="search"
+					name="q"
+					enterkeyhint="search"
+					placeholder="Suchen…"
+					aria-label="Produkt suchen"
+					class="h-12 w-full rounded-xl bg-surface px-4 text-base outline-accent"
+					value={query()}
+					onInput={(e) => setQuery(e.currentTarget.value)}
+				/>
+				<div class="flex gap-2">
+					<ToggleButton.Root class={chip} pressed={vegan()} onChange={setVegan}>
+						🌱 vegan
+					</ToggleButton.Root>
+					<ToggleButton.Root
+						class={chip}
+						pressed={glutenfree()}
+						onChange={setGlutenfree}
+					>
+						🌾 glutenfrei
+					</ToggleButton.Root>
+				</div>
+			</div>
 			<div class="flex-1 overflow-y-auto">
 				<Show when={!typing() && shown().length}>
 					<h2 class={heading}>Zuletzt hinzugefügt</h2>
@@ -71,30 +95,6 @@ export function Finder() {
 						{(p) => <ProductRow product={p} />}
 					</For>
 				</ul>
-			</div>
-			<div class="flex shrink-0 flex-col gap-2 border-t p-3">
-				<div class="flex gap-2">
-					<ToggleButton.Root class={chip} pressed={vegan()} onChange={setVegan}>
-						🌱 vegan
-					</ToggleButton.Root>
-					<ToggleButton.Root
-						class={chip}
-						pressed={glutenfree()}
-						onChange={setGlutenfree}
-					>
-						🌾 glutenfrei
-					</ToggleButton.Root>
-				</div>
-				<input
-					type="search"
-					name="q"
-					enterkeyhint="search"
-					placeholder="Suchen…"
-					aria-label="Produkt suchen"
-					class="h-12 w-full rounded-xl bg-surface px-4 text-base outline-accent"
-					value={query()}
-					onInput={(e) => setQuery(e.currentTarget.value)}
-				/>
 			</div>
 		</>
 	);
